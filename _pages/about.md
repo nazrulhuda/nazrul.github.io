@@ -67,7 +67,7 @@ I am a software engineer and ML engineer in New York City. I like building syste
     <p>
       <a class="btn btn--info btn--small" href="https://youtu.be/AQkmil7ZKEE">Watch demo (1:55)</a>
       <a class="btn btn--inverse btn--small" href="https://github.com/disys-lab/Skeptical-MCP-For-zkSNARKs">Code</a>
-      <a class="btn btn--inverse btn--small" href="https://github.com/disys-lab/Skeptical-MCP-For-zkSNARKs/blob/main/manuscript/Natural-Language-ZK-Verification-via-Skeptical-MCP-Tools.pdf">Paper</a>
+      <a class="btn btn--inverse btn--small" href="https://arxiv.org/abs/2611.36609">Paper</a>
       <a class="btn btn--inverse btn--small" href="/images/skeptical_architecture.png">Architecture</a>
     </p>
   </div>
